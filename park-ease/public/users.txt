@@ -1,0 +1,3 @@
+# role,email,password,name
+nest_user,user@demo.com,password123,Demo User
+nest_host,host@demo.com,password123,Demo Host
