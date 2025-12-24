@@ -1,0 +1,6 @@
+{"id":"p1","city":"Dhaka","area":"Gulshan","zip":"1212","apartment":"12B","address":"House 12, Road 45, Gulshan","priceHour":80,"priceDay":500,"spots":2,"currency":"BDT","lat":23.7925,"lng":90.4070}
+{"id":"p2","city":"Dhaka","area":"Dhanmondi","zip":"1209","apartment":"5A","address":"Road 27, Dhanmondi","priceHour":60,"priceDay":380,"spots":1,"currency":"BDT","lat":23.7461,"lng":90.3760}
+{"id":"p3","city":"Dhaka","area":"Uttara","zip":"1230","apartment":"9C","address":"Sector 4, Uttara","priceHour":55,"priceDay":340,"spots":3,"currency":"BDT","lat":23.8766,"lng":90.3803}
+{"id":"p4","city":"Chattogram","area":"Agrabad","zip":"4100","apartment":"3D","address":"Agrabad Commercial Area","priceHour":70,"priceDay":420,"spots":2,"currency":"BDT","lat":22.3330,"lng":91.8120}
+{"id":"p5","city":"Sylhet","area":"Zindabazar","zip":"3100","apartment":"6F","address":"Zindabazar Main","priceHour":50,"priceDay":300,"spots":2,"currency":"BDT","lat":24.8980,"lng":91.8687}
+{"id":"p6","city":"Rajshahi","area":"Shaheb Bazar","zip":"6000","apartment":"2A","address":"Shaheb Bazar Area","priceHour":45,"priceDay":280,"spots":1,"currency":"BDT","lat":24.3660,"lng":88.6241}

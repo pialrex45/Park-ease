@@ -1,6 +1,7 @@
 "use client";
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { getSeedUsers, mergeUsers } from "@lib/users";
+import { getSeedPlaces, mergePlaces, getSeedBookings, mergeBookings } from "@lib/places";
 import { clearSession, getSession, loginUser, signupUser } from "@lib/auth";
 import { ROLES } from "@lib/constants";
 
@@ -30,6 +31,10 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
     (async () => {
       const seed = await getSeedUsers();
       mergeUsers(seed); // ensure seed + local merged into local cache for quick lookup
+      const placeSeed = await getSeedPlaces();
+      mergePlaces(placeSeed);
+      const bookingSeed = await getSeedBookings();
+      mergeBookings(bookingSeed);
       const session = getSession();
       setUser(session);
       setLoading(false);

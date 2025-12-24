@@ -1,0 +1,3 @@
+{"id":"b10","placeId":"p1","title":"Gulshan, Dhaka","date":"2025-12-24 09:00","status":"Pending","userEmail":"user@demo.com"}
+{"id":"b11","placeId":"p2","title":"Dhanmondi, Dhaka","date":"2025-12-24 19:00","status":"Confirmed","userEmail":"user@demo.com"}
+{"id":"b12","placeId":"p3","title":"Uttara, Dhaka","date":"2025-12-25 08:30","status":"Pending","userEmail":"host@demo.com"}

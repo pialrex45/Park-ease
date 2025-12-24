@@ -1,3 +1,5 @@
+import MultiPinMap from "./MultiPinMap";
+
 export default function DemoMapSection() {
   return (
     <section id="demo-map" className="bg-ash">
@@ -8,11 +10,7 @@ export default function DemoMapSection() {
           <button className="rounded-full px-4 py-2 bg-primary text-white hover:bg-primary-light transition">Search</button>
         </div>
         <div className="mt-6 rounded-2xl overflow-hidden border border-gray-100 shadow-soft bg-white">
-          <iframe
-            title="OpenStreetMap"
-            src="https://www.openstreetmap.org/export/embed.html?bbox=-0.14%2C51.50%2C-0.10%2C51.52&layer=mapnik"
-            className="w-full h-[360px]"
-          />
+          <MultiPinMap />
         </div>
       </div>
     </section>

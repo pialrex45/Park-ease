@@ -1,8 +1,8 @@
 export default function PricingTeaser() {
   const tiers = [
-    { name: "Hourly", price: "$3–$6", desc: "Pay only for the time you park." },
-    { name: "Daily", price: "$12–$25", desc: "Save with full-day rates at select spots." },
-    { name: "Host Earnings", price: "Up to $500/mo", desc: "Earn by listing your unused garage." },
+    { name: "Hourly", price: "৳50–৳120", desc: "Pay only for the time you park." },
+    { name: "Daily", price: "৳300–৳800", desc: "Save with full-day rates at select spots." },
+    { name: "Host Earnings", price: "Up to ৳50,000/mo", desc: "Earn by listing your unused garage." },
   ];
   return (
     <section className="bg-white">

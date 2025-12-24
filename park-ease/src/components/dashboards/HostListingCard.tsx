@@ -12,8 +12,8 @@ export default function HostListingCard({ listing }: { listing: { id: string; ti
       </div>
       <div className="mt-3 flex items-center justify-between">
         <div>
-          <div className="text-sm">${listing.priceHour}/hr</div>
-          <div className="text-sm">${listing.priceDay}/day</div>
+          <div className="text-sm">৳{listing.priceHour}/hr</div>
+          <div className="text-sm">৳{listing.priceDay}/day</div>
         </div>
         <div className="flex items-center gap-2">
           <button className="px-3 py-1 rounded border hover:bg-ash transition">Edit</button>
